@@ -341,89 +341,23 @@ class View_data (context: Context, data: Data): Data(data) // contains all DB da
         val months_shown = show_months && (months > 0 || !weeks_shown && !days_shown && !hours_shown && !minutes_shown && !seconds_shown)
         val years_shown = show_years && (years > 0 || !months_shown && !weeks_shown && !days_shown && !hours_shown && !minutes_shown && !seconds_shown)
 
-        val and = res.getString(R.string.and)
+        val parts = ArrayList<String>()
+        if(years_shown)   parts.add(res.getQuantityString(R.plurals.year,   years.toInt(),   years.toInt()))
+        if(months_shown)  parts.add(res.getQuantityString(R.plurals.month,  months.toInt(),  months.toInt()))
+        if(weeks_shown)   parts.add(res.getQuantityString(R.plurals.week,   weeks.toInt(),   weeks.toInt()))
+        if(days_shown)    parts.add(res.getQuantityString(R.plurals.day,    days.toInt(),    days.toInt()))
+        if(hours_shown)   parts.add(res.getQuantityString(R.plurals.hour,   hours.toInt(),   hours.toInt()))
+        if(minutes_shown) parts.add(res.getQuantityString(R.plurals.minute, minutes.toInt(), minutes.toInt()))
+        if(seconds_shown) parts.add(res.getQuantityString(R.plurals.second, seconds.toInt(), seconds.toInt()))
 
-        // figure out plurality and which unit to add 'and' to
-        if(years_shown)
+        // join units w/ locale-specific separators, using a different one before the last unit (ex: ", and ")
+        val sep = res.getString(R.string.time_sep)
+        val last_sep = res.getString(R.string.time_last_sep)
+        for((i, part) in parts.withIndex())
         {
-            remaining_str += res.getQuantityString(R.plurals.year, years.toInt(), years.toInt())
-
-            val trailing = (if(months_shown) 1 else 0) +
-                    (if(weeks_shown) 1 else 0) +
-                    (if(days_shown) 1 else 0) +
-                    (if(hours_shown) 1 else 0) +
-                    (if(minutes_shown) 1 else 0) +
-                    if(seconds_shown) 1 else 0
-            if(trailing > 1)
-                remaining_str += ", "
-            else if(trailing == 1)
-                remaining_str += ", $and "
-        }
-
-        if(months_shown)
-        {
-            remaining_str += res.getQuantityString(R.plurals.month, months.toInt(), months.toInt())
-
-            val trailing = (if(weeks_shown) 1 else 0) +
-                    (if(days_shown) 1 else 0) +
-                    (if(hours_shown) 1 else 0) +
-                    (if(minutes_shown) 1 else 0) +
-                    if(seconds_shown) 1 else 0
-            if(trailing > 1)
-                remaining_str += ", "
-            else if(trailing == 1)
-                remaining_str += ", $and "
-        }
-
-        if(weeks_shown)
-        {
-            remaining_str += res.getQuantityString(R.plurals.week, weeks.toInt(), weeks.toInt())
-
-            val trailing = (if(days_shown) 1 else 0) +
-                    (if(hours_shown) 1 else 0) +
-                    (if(minutes_shown) 1 else 0) +
-                    if(seconds_shown) 1 else 0
-            if(trailing > 1)
-                remaining_str += ", "
-            else if(trailing == 1)
-                remaining_str += ", $and "
-        }
-
-        if(days_shown)
-        {
-            remaining_str += res.getQuantityString(R.plurals.day, days.toInt(), days.toInt())
-
-            val trailing = (if(hours_shown) 1 else 0) +
-                    (if(minutes_shown) 1 else 0) +
-                    if(seconds_shown) 1 else 0
-            if(trailing > 1)
-                remaining_str += ", "
-            else if(trailing == 1)
-                remaining_str += ", $and "
-        }
-
-        if(hours_shown)
-        {
-            remaining_str += res.getQuantityString(R.plurals.hour, hours.toInt(), hours.toInt())
-
-            val trailing = (if(minutes_shown) 1 else 0) + if(seconds_shown) 1 else 0
-            if(trailing > 1)
-                remaining_str += ", "
-            else if(trailing == 1)
-                remaining_str += ", $and "
-        }
-
-        if(minutes_shown)
-        {
-            remaining_str += res.getQuantityString(R.plurals.minute, minutes.toInt(), minutes.toInt())
-
-            if(seconds_shown)
-                remaining_str += ", $and "
-        }
-
-        if(seconds_shown)
-        {
-            remaining_str += res.getQuantityString(R.plurals.second, seconds.toInt(), seconds.toInt())
+            if(i > 0)
+                remaining_str += if(i == parts.size - 1) last_sep else sep
+            remaining_str += part
         }
 
         return remaining_str

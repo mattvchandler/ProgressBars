@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Progress Bars</string>
+    <string name="app_license">Questo programma non è coperto da alcuna garanzia.\nVedi la <a href="https://opensource.org/licenses/mit-license.php">Licenza MIT (MIT)</a> per i dettagli.</string>
+    <string name="app_website"><a href="https://www.github.com/mattvchandler/ProgressBars">Progress Bars su Github</a></string>
+    <string name="app_logo_desc">Logo di Progress Bars</string>
+
+    <plurals name="second">
+        <item quantity="one">%d secondo</item>
+        <item quantity="many">%d secondi</item>
+        <item quantity="other">%d secondi</item>
+    </plurals>
+
+    <plurals name="minute">
+        <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minuti</item>
+        <item quantity="other">%d minuti</item>
+    </plurals>
+
+    <plurals name="hour">
+        <item quantity="one">%d ora</item>
+        <item quantity="many">%d ore</item>
+        <item quantity="other">%d ore</item>
+    </plurals>
+
+    <plurals name="day">
+        <item quantity="one">%d giorno</item>
+        <item quantity="many">%d giorni</item>
+        <item quantity="other">%d giorni</item>
+    </plurals>
+
+    <plurals name="week">
+        <item quantity="one">%d settimana</item>
+        <item quantity="many">%d settimane</item>
+        <item quantity="other">%d settimane</item>
+    </plurals>
+
+    <plurals name="month">
+        <item quantity="one">%d mese</item>
+        <item quantity="many">%d mesi</item>
+        <item quantity="other">%d mesi</item>
+    </plurals>
+
+    <plurals name="year">
+        <item quantity="one">%d anno</item>
+        <item quantity="many">%d anni</item>
+        <item quantity="other">%d anni</item>
+    </plurals>
+
+    <string-array name="time_units">
+        <item>Secondi</item>
+        <item>Minuti</item>
+        <item>Ore</item>
+        <item>Giorni</item>
+        <item>Settimane</item>
+        <item>Mesi</item>
+        <item>Anni</item>
+    </string-array>
+
+    <string name="on">di</string>
+    <string name="time_sep">", "</string>
+    <string name="time_last_sep">" e "</string>
+
+    <string name="edit_title">Modifica timer</string>
+    <string name="add_title">Aggiungi nuovo timer</string>
+    <string name="add_title_short">Aggiungi timer</string>
+
+    <string name="about">Informazioni</string>
+
+    <string name="settings">Impostazioni</string>
+
+    <string name="pref_date_format_title">Formato data</string>
+    <string-array name="pref_date_format_display">
+        <item>Predefinito della lingua</item>
+        <item>AAAA-MM-GG</item>
+    </string-array>
+
+    <string name="pref_first_day_of_wk_title">Inizio della settimana</string>
+    <string-array name="pref_first_day_of_wk_display">
+        <item>Predefinito della lingua</item>
+        <item>Sabato</item>
+        <item>Domenica</item>
+        <item>Lunedì</item>
+    </string-array>
+
+    <string name="pref_system_notifications">Impostazioni notifiche</string>
+
+    <string name="pref_widget_refresh_title">Frequenza di aggiornamento del widget</string>
+    <string-array name="pref_widget_refresh_display">
+        <item>5 secondi</item>
+        <item>15 secondi</item>
+        <item>30 secondi</item>
+        <item>1 minuto</item>
+        <item>15 minuti</item>
+        <item>30 minuti</item>
+        <item>Ogni ora</item>
+        <item>Ogni giorno</item>
+    </string-array>
+
+    <string name="pref_widget_text_color_title">Colore del testo del widget</string>
+    <string-array name="pref_widget_text_color_display" tools:ignore="InconsistentArrays">
+        <item>Bianco</item>
+        <item>Nero</item>
+    </string-array>
+
+    <string name="pref_widget_bg_title">Sfondo del widget</string>
+
+    <string name="pref_theme_title">Tema giorno / notte</string>
+    <string-array name="pref_theme_display" tools:ignore="InconsistentArrays">
+        <item>Segui il sistema</item>
+        <item>Giorno</item>
+        <item>Notte</item>
+        <item>Automatico (in base a posizione / ora)</item>
+    </string-array>
+    <string name="loc_perm_title">"Consentire l'accesso alla posizione?"</string>
+    <string name="loc_perm_msg">"Ti verrà chiesto di consentire l'accesso alla posizione.\n\nSe lo consenti, la tua posizione verrà usata per cambiare tema all'alba e al tramonto locali. Altrimenti verranno usati orari predefiniti.\n\nI dati di posizione non vengono salvati né usati in altro modo."</string>
+
+    <string name="notification_channel_name">Inizio / fine timer predefiniti</string>
+    <string name="notification_channel_desc">Notifiche predefinite per quando un timer inizia o termina</string>
+    <string name="notification_channel_group_name">Impostazioni specifiche del timer</string>
+
+    <string-array name="day_of_week_abbr">
+        <item>Do</item>
+        <item>Lu</item>
+        <item>Ma</item>
+        <item>Me</item>
+        <item>Gi</item>
+        <item>Ve</item>
+        <item>Sa</item>
+    </string-array>
+
+    <string-array name="day_of_week">
+        <item>Domenica</item>
+        <item>Lunedì</item>
+        <item>Martedì</item>
+        <item>Mercoledì</item>
+        <item>Giovedì</item>
+        <item>Venerdì</item>
+        <item>Sabato</item>
+    </string-array>
+
+    <string name="invalid_date">"Data non valida: %1$s. Il formato corretto è: %2$s"</string>
+    <string name="invalid_time">"Ora non valida: %1$s. Il formato corretto è: %2$s"</string>
+    <string name="end_before_start_err">Errore: la data/ora di fine è precedente a quella di inizio</string>
+
+    <string name="start_time">Inizio:</string>
+    <string name="end_time">Fine:</string>
+
+    <string name="add_butt_title">Aggiungi nuovo timer</string>
+    <string name="save_butt_title">Salva timer</string>
+    <string name="undo">Annulla</string>
+    <string name="redo">Ripeti</string>
+
+    <string name="timer_title">Titolo del timer</string>
+    <string name="pre_text">Testo prima dell\'inizio</string>
+    <string name="start_text">Testo all\'inizio</string>
+    <string name="countdown_text">Testo del conto alla rovescia</string>
+    <string name="complete_text">Testo al completamento</string>
+    <string name="post_text">Testo dopo la fine</string>
+    <string name="single_pre_text">Testo prima dell\'evento</string>
+    <string name="single_complete_text">Testo all\'evento</string>
+    <string name="single_post_text">Testo dopo l\'evento</string>
+
+    <string name="separate_time">Orari di inizio e fine separati</string>
+    <string name="single_date_txt">Data</string>
+    <string name="single_time_txt">Ora</string>
+    <string name="single_tz_prompt">Fuso orario</string>
+
+    <string name="start_date_txt">Data di inizio</string>
+    <string name="start_time_txt">Ora di inizio</string>
+    <string name="start_tz_prompt">Fuso orario di inizio</string>
+
+    <string name="end_date_txt">Data di fine</string>
+    <string name="end_time_txt">Ora di fine</string>
+    <string name="end_tz_prompt">Fuso orario di fine</string>
+
+    <string name="choose_tz">Scegli un fuso orario</string>
+    <string name="tz_list_subtitle">%1$s (%2$s)</string>
+
+    <string name="repeat">Ripeti</string>
+    <string name="repeat_every">ogni</string>
+    <string name="repeat_unit_prompt">Unità di ripetizione</string>
+    <string name="invalid_repeat_count">Numero di ripetizioni non valido. Deve essere > 0</string>
+    <string name="days_of_week_title">Giorni della settimana in cui ripetere</string>
+    <string name="no_days_of_week_err">Errore: nessun giorno selezionato</string>
+
+    <string name="start_clock_butt">Scegli l\'ora di inizio da un orologio</string>
+    <string name="start_cal_butt">Scegli la data di inizio da un calendario</string>
+    <string name="end_clock_butt">Scegli l\'ora di fine da un orologio</string>
+    <string name="end_cal_butt">Scegli la data di fine da un calendario</string>
+
+    <string name="precision">Numero di cifre decimali mostrate</string>
+
+    <string name="show_elements_header">Informazioni da mostrare</string>
+    <string name="show_units_header">Unità di tempo da mostrare</string>
+    <string name="countdown_text_header">Messaggi del conto alla rovescia</string>
+
+    <string name="notification_settings">Impostazioni notifiche</string>
+    <string name="notification_reset">Ripristina impostazioni notifiche</string>
+    <string name="notification_reset_msg">Impostazioni notifiche ripristinate ai valori predefiniti</string>
+
+    <string name="notification_priority_label">Priorità della notifica</string>
+    <string-array name="notification_priority_levels_disp">
+        <item>Minima</item>
+        <item>Bassa</item>
+        <item>Predefinita</item>
+        <item>Alta</item>
+        <item>Massima</item>
+    </string-array>
+
+    <string-array name="show_elements">
+        <item>Barra di avanzamento</item>
+        <item>Ora di inizio</item>
+        <item>Ora di fine</item>
+    </string-array>
+
+    <string name="single_show_element">Mostra l\'ora dell\'evento</string>
+
+    <string name="terminate">Ferma il timer al completamento</string>
+    <string name="single_terminate">Ferma il conto alla rovescia all\'evento</string>
+    <string name="start_notify">Invia una notifica all\'inizio</string>
+    <string name="end_notify">Invia una notifica al completamento</string>
+    <string name="single_notify">Invia una notifica all\'evento</string>
+
+    <string name="default_title">Nuovo timer</string>
+    <string name="default_pre_text">"Tempo all'inizio: "</string>
+    <string name="default_start_text">Iniziato</string>
+    <string name="default_countdown_text">"Tempo rimanente: "</string>
+    <string name="default_complete_text">Completato</string>
+    <string name="default_post_text">"Tempo dal completamento: "</string>
+    <string name="default_single_complete_text">Evento raggiunto</string>
+    <string name="default_single_pre_text">"Tempo all'evento: "</string>
+    <string name="default_single_post_text">"Tempo dall'evento: "</string>
+
+    <string name="loading">Caricamento…</string>
+
+    <string name="prompt_exact_alarm">Consentire l\'invio delle notifiche esattamente quando un timer termina?</string>
+</resources>
