@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string-array name="pref_theme_display" tools:ignore="InconsistentArrays">
+        <item>システムに従う</item>
+        <item>ライト</item>
+        <item>ダーク</item>
+        <item>自動 (位置情報/時間ベース)</item>
+        <item>自動 (バッテリーセーバー時にダーク)</item>
+    </string-array>
+</resources>

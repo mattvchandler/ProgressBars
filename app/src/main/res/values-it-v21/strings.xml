@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string-array name="pref_theme_display" tools:ignore="InconsistentArrays">
+        <item>Segui il sistema</item>
+        <item>Giorno</item>
+        <item>Notte</item>
+        <item>Automatico (in base a posizione / ora)</item>
+        <item>Risparmio batteria (modalità notte quando si risparmia batteria)</item>
+    </string-array>
+</resources>
